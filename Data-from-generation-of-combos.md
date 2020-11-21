@@ -25,6 +25,7 @@
 "TogawaInnovative",  80690
 "TogawaMechanical",  80466
 "TogawaAgricultural",  80040
+
 "CrimeaIndustrial",  99740
 "CrimeaEngineering",  94441
 "CrimeaMilitant",  95281
@@ -32,6 +33,7 @@
 "CrimeaInnovative",  93978
 "CrimeaMechanical",  94484
 "CrimeaAgricultural",  94593
+
 "SaxonyIndustrial",  85150
 "SaxonyEngineering",  80341
 "SaxonyMilitant",  80016
@@ -39,6 +41,7 @@
 "SaxonyInnovative",  80237
 "SaxonyMechanical",  80397
 "SaxonyAgricultural",  80002
+
 "PolaniaIndustrial",  84738
 "PolaniaEngineering",  80797
 "PolaniaMilitant",  80125
@@ -46,6 +49,7 @@
 "PolaniaInnovative",  80295
 "PolaniaMechanical",  80393
 "PolaniaAgricultural",  80570
+
 "AlbionIndustrial",  84901
 "AlbionEngineering",  80068
 "AlbionMilitant",  80143
@@ -53,6 +57,7 @@
 "AlbionInnovative",  79996
 "AlbionMechanical",  80017
 "AlbionAgricultural",  80468
+
 "NordicIndustrial",  84470
 "NordicEngineering",  80141
 "NordicMilitant",  80133
@@ -60,6 +65,7 @@
 "NordicInnovative",  80483
 "NordicMechanical",  80306
 "NordicAgricultural",  80606
+
 "RusvietIndustrial",  0
 "RusvietEngineering",  94435
 "RusvietMilitant",  94292
