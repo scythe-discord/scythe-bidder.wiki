@@ -1,6 +1,6 @@
-"num players:",  4
-"num runs: ",  1000000
-"num repicks: ",  0
+Data generated on 21st November, 2020 <br>
+4 Players with IFA, and with Rusviet Industrial and Crimea Patriotic disallowed <br>
+Number of times the game combos were generated: 1,000,000
 
 ```
 "Togawa",  571380
