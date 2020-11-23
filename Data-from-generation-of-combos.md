@@ -1,7 +1,7 @@
-Data generated on 23rd November, 2020 <br>
+# Data generated on 23rd November, 2020 <br>
 4 Players with IFA<br>
 
-Dataset 1
+## Dataset 1
 Number of sets of valid game combos that were generated: 1,000,000<br>
 Number of sets that including banned combos: 192921<br>
 Data including banned combos
@@ -80,7 +80,7 @@ Data including banned combos
 "RusvietAgricultural",  96275
 ```
 
-Dataset 2
+## Dataset 2
 Number of sets of valid game combos that were generated: 1,000,000<br>
 Number of sets that including banned combos: 185072<br>
 Data excluding banned combos
@@ -159,7 +159,7 @@ Data excluding banned combos
 "RusvietAgricultural",  88969
 ```
 
-Data generated on 21st November, 2020 <br>
+# Data generated on 21st November, 2020 <br>
 4 Players with IFA, and with Rusviet Industrial and Crimea Patriotic disallowed <br>
 Number of times the game combos were generated: 1,000,000
 
