@@ -1,7 +1,8 @@
 # Data generated on 23rd November, 2020 <br>
-4 Players with IFA<br>
+We have two datasets for this date. Dataset 1 includes the numbers for banned combos to prove that the simple algorithm does generate all combos with equal probability. Dataset 2 excludes the numbers for banned combos to show that the chance of getting "Industrial" or "Patriotic" is ~8% higher than for the other mats for any faction. This is because the existence of these combos reduces the probability of a banned combo being generated (or vice versa).
 
 ## Dataset 1
+4 Players with IFA<br>
 Number of sets of valid game combos that were generated: 1,000,000<br>
 Number of sets that including banned combos: 192921<br>
 Data including banned combos
@@ -81,6 +82,7 @@ Data including banned combos
 ```
 
 ## Dataset 2
+4 Players with IFA<br>
 Number of sets of valid game combos that were generated: 1,000,000<br>
 Number of sets that including banned combos: 185072<br>
 Data excluding banned combos
