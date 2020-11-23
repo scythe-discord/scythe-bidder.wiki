@@ -1,3 +1,164 @@
+Data generated on 23rd November, 2020 <br>
+4 Players with IFA<br>
+
+Dataset 1
+Number of sets of valid game combos that were generated: 1,000,000<br>
+Number of sets that including banned combos: 192921<br>
+Data including banned combos
+
+```
+"Togawa",  677594
+"Crimea",  676523
+"Saxony",  676840
+"Polania",  677240
+"Albion",  677365
+"Nordic",  678040
+"Rusviet",  675726
+
+"Industrial",  677441
+"Engineering",  677246
+"Militant",  677900
+"Patriotic",  676000
+"Innovative",  676896
+"Mechanical",  676423
+"Agricultural",  677422
+
+"TogawaIndustrial",  96373
+"TogawaEngineering",  97114
+"TogawaMilitant",  97349
+"TogawaPatriotic",  96504
+"TogawaInnovative",  96924
+"TogawaMechanical",  96476
+"TogawaAgricultural",  96854
+
+"CrimeaIndustrial",  97175
+"CrimeaEngineering",  96422
+"CrimeaMilitant",  96269
+"CrimeaPatriotic",  96058
+"CrimeaInnovative",  96839
+"CrimeaMechanical",  96526
+"CrimeaAgricultural",  97234
+
+"SaxonyIndustrial",  97079
+"SaxonyEngineering",  97021
+"SaxonyMilitant",  96782
+"SaxonyPatriotic",  96453
+"SaxonyInnovative",  96253
+"SaxonyMechanical",  96492
+"SaxonyAgricultural",  96760
+
+"PolaniaIndustrial",  96522
+"PolaniaEngineering",  96840
+"PolaniaMilitant",  97287
+"PolaniaPatriotic",  96798
+"PolaniaInnovative",  96397
+"PolaniaMechanical",  96801
+"PolaniaAgricultural",  96595
+
+"AlbionIndustrial",  96432
+"AlbionEngineering",  96730
+"AlbionMilitant",  97163
+"AlbionPatriotic",  96424
+"AlbionInnovative",  97155
+"AlbionMechanical",  96320
+"AlbionAgricultural",  97141
+
+"NordicIndustrial",  96997
+"NordicEngineering",  96831
+"NordicMilitant",  96391
+"NordicPatriotic",  97053
+"NordicInnovative",  97181
+"NordicMechanical",  97024
+"NordicAgricultural",  96563
+
+"RusvietIndustrial",  96863
+"RusvietEngineering",  96288
+"RusvietMilitant",  96659
+"RusvietPatriotic",  96710
+"RusvietInnovative",  96147
+"RusvietMechanical",  96784
+"RusvietAgricultural",  96275
+```
+
+Dataset 2
+Number of sets of valid game combos that were generated: 1,000,000<br>
+Number of sets that including banned combos: 185072<br>
+Data excluding banned combos
+
+```
+"Togawa",  584056
+"Crimea",  540198
+"Saxony",  583223
+"Polania",  583445
+"Albion",  584181
+"Nordic",  585424
+"Rusviet",  539473
+
+"Industrial",  540474
+"Engineering",  584155
+"Militant",  583636
+"Patriotic",  540219
+"Innovative",  583663
+"Mechanical",  584296
+"Agricultural",  583557
+
+"TogawaIndustrial",  89105
+"TogawaEngineering",  80801
+"TogawaMilitant",  81857
+"TogawaPatriotic",  88342
+"TogawaInnovative",  81236
+"TogawaMechanical",  81359
+"TogawaAgricultural",  81356
+
+"CrimeaIndustrial",  96670
+"CrimeaEngineering",  88951
+"CrimeaMilitant",  88480
+"CrimeaPatriotic",  0
+"CrimeaInnovative",  88880
+"CrimeaMechanical",  88967
+"CrimeaAgricultural",  88250
+
+"SaxonyIndustrial",  88871
+"SaxonyEngineering",  81506
+"SaxonyMilitant",  80948
+"SaxonyPatriotic",  88705
+"SaxonyInnovative",  80808
+"SaxonyMechanical",  81028
+"SaxonyAgricultural",  81357
+
+"PolaniaIndustrial",  88285
+"PolaniaEngineering",  81688
+"PolaniaMilitant",  80864
+"PolaniaPatriotic",  88931
+"PolaniaInnovative",  81015
+"PolaniaMechanical",  81368
+"PolaniaAgricultural",  81294
+
+"AlbionIndustrial",  88459
+"AlbionEngineering",  81188
+"AlbionMilitant",  81424
+"AlbionPatriotic",  88619
+"AlbionInnovative",  81514
+"AlbionMechanical",  81805
+"AlbionAgricultural",  81172
+
+"NordicIndustrial",  89084
+"NordicEngineering",  81576
+"NordicMilitant",  81573
+"NordicPatriotic",  88955
+"NordicInnovative",  81804
+"NordicMechanical",  81273
+"NordicAgricultural",  81159
+
+"RusvietIndustrial",  0
+"RusvietEngineering",  88445
+"RusvietMilitant",  88490
+"RusvietPatriotic",  96667
+"RusvietInnovative",  88406
+"RusvietMechanical",  88496
+"RusvietAgricultural",  88969
+```
+
 Data generated on 21st November, 2020 <br>
 4 Players with IFA, and with Rusviet Industrial and Crimea Patriotic disallowed <br>
 Number of times the game combos were generated: 1,000,000
