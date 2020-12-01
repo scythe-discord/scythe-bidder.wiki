@@ -1,3 +1,89 @@
+# Data generated on 01st December, 2020 <br>
+The algorithm has been modified to reject a set of valid combos with a probability of **0.1425*n** where 
+* n = 2 if both Industrial and Patriotic are present in the set
+* n = 1 if only one of Industrial and Patriotic is present in the set
+* n = 0 if neither Industrial or Patriotic is present in the set
+The following dataset has been obtained with this algorithm and the probability of each valid faction-player mat combination being generated is essentially equal.
+
+## Dataset
+4 Players with IFA<br>
+Number of sets of valid game combos that were generated: 1,000,000<br>
+Sets rejected (sets with banned combos + sets rejected due to above modification): 406,868<br>
+```
+"Togawa",  582670
+"Crimea",  543062
+"Saxony",  582068
+"Polania",  582780
+"Albion",  583111
+"Nordic",  583698
+"Rusviet",  542611
+
+"Industrial",  506551
+"Engineering",  596942
+"Militant",  596893
+"Patriotic",  507020
+"Innovative",  597103
+"Mechanical",  597727
+"Agricultural",  597764
+
+"TogawaIndustrial",  83265
+"TogawaEngineering",  83506
+"TogawaMilitant",  83503
+"TogawaPatriotic",  83073
+"TogawaInnovative",  82982
+"TogawaMechanical",  83267
+"TogawaAgricultural",  83074
+
+"CrimeaIndustrial",  90516
+"CrimeaEngineering",  90513
+"CrimeaMilitant",  90203
+"CrimeaPatriotic",  0
+"CrimeaInnovative",  90366
+"CrimeaMechanical",  90483
+"CrimeaAgricultural",  90981
+
+"SaxonyIndustrial",  82926
+"SaxonyEngineering",  82940
+"SaxonyMilitant",  83282
+"SaxonyPatriotic",  83312
+"SaxonyInnovative",  82995
+"SaxonyMechanical",  83116
+"SaxonyAgricultural",  83497
+
+"PolaniaIndustrial",  83185
+"PolaniaEngineering",  82753
+"PolaniaMilitant",  82936
+"PolaniaPatriotic",  83451
+"PolaniaInnovative",  83157
+"PolaniaMechanical",  83924
+"PolaniaAgricultural",  83374
+
+"AlbionIndustrial",  83102
+"AlbionEngineering",  83658
+"AlbionMilitant",  82591
+"AlbionPatriotic",  83489
+"AlbionInnovative",  83440
+"AlbionMechanical",  83194
+"AlbionAgricultural",  83637
+
+"NordicIndustrial",  83557
+"NordicEngineering",  83468
+"NordicMilitant",  83581
+"NordicPatriotic",  83261
+"NordicInnovative",  83264
+"NordicMechanical",  83105
+"NordicAgricultural",  83462
+
+"RusvietIndustrial",  0
+"RusvietEngineering",  90104
+"RusvietMilitant",  90797
+"RusvietPatriotic",  90434
+"RusvietInnovative",  90899
+"RusvietMechanical",  90638
+"RusvietAgricultural",  89739
+```
+
+
 # Data generated on 23rd November, 2020 <br>
 We have two datasets for this algorithm (generate faction-mat combos for the required number of players, and re-generate if banned combos are present). The probability of regeneration seems to be a little less than 1/6. [Dataset 1](https://github.com/scythe-discord/scythe-bidder/wiki/Data-from-generation-of-combos#dataset-1) includes the numbers for banned combos to prove that the simple algorithm does generate all combos with equal probability. [Dataset 2](https://github.com/scythe-discord/scythe-bidder/wiki/Data-from-generation-of-combos#dataset-2) excludes the numbers for banned combos to show that the chance of getting "Industrial" or "Patriotic" is ~8-9% higher than for the other mats for any faction. This is because the existence of these combos reduces the probability of a banned combo being generated (or vice versa).
 
